@@ -15,7 +15,7 @@ Once you click on an artist, you'll see a page with more info about them, like t
 The website is hosted using Vercel, which makes it easy for anyone to access. Just click on the link, and you're there!
 
 
-## I am using Git as my source control system for several reasons:
+## I am using Git as my source control system for 3 reasons:
 
 ### 1. Distributed Version Control
  Git allows for easy collaboration and branching, enabling developers to work independently on different features.
